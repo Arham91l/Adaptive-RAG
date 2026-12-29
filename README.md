@@ -68,11 +68,11 @@ Copilot calling the server's `search` tool over MCP. Copilot writes the final an
 
 **UploadFile attributes** (`size` and `headers` come from the installed library, not from the retrieved page):
 
-![Copilot using the adaptive-rag search tool for UploadFile](docs/mcp-search-uploadfile.png)
+<img width="1308" height="586" alt="Screenshot 2026-12-29 160821" src="https://github.com/user-attachments/assets/82289fd1-5cbe-4899-a259-08712660ef0c" />
 
 **Default status code:**
 
-![Copilot calling the adaptive-rag search tool twice for status codes](docs/mcp-search-status-code.png)
+<img width="1317" height="567" alt="Screenshot 2026-12-29 160932" src="https://github.com/user-attachments/assets/27d43368-b114-4b29-907d-2a4ba551825a" />
 
 ## Setup
 

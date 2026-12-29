@@ -110,6 +110,9 @@ Set `CORPUS` (folder of PDF, Markdown or text files), `DOMAIN` (what they are ab
 - Groq free-tier rate limits add latency.
 - Next: a feedback-trained router, comparison against always-dense and always-rerank, and a Streamlit demo.
 
+## Live link
+https://adaptive-rag-blqdtb6zdmcwyeqqgxs5re.streamlit.app/
+
 ## Credits
 
 The corpus in `corpus/` is the [FastAPI](https://github.com/fastapi/fastapi) documentation, MIT licensed (see `corpus/LICENSE`).

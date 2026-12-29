@@ -8,6 +8,6 @@ sentence-transformers
 faiss-cpu
 rank-bm25
 tavily-python
-pymupdf4llm==0.3.4=1.28.2
+pymupdf4llm==0.3.4
 pandas
 streamlit

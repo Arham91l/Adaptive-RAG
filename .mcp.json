@@ -1,0 +1,18 @@
+{
+	"mcpServers": {
+		"adaptive-rag": {
+			"type": "stdio",
+			"command": "D:\\ARHAM\\adaptive_rag_mcp/.venv/Scripts/python.exe",
+			"args": [
+				"D:\\ARHAM\\adaptive_rag_mcp/server.py"
+			],
+			"tools": [
+				"*"
+			],
+			"env": {
+				"GROQ_API_KEY": "${GROQ_API_KEY}",
+				"TAVILY_API_KEY": "${TAVILY_API_KEY}"
+			}
+		}
+	}
+}
